@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+ <head>
+    <meta charset="UTF-8"/>
+    <title> personal course organizer</title>
+    <meta name="description"contect=" A website for organizing courses"/>
+     <link rel="stylesheet" href="css.master/style.css">
+ </head>
+    <body>
+        <header>
+           <h1> personal course organizer </h1>
+                   <nav>
+  <a href="index.html"><b>Home</b></a>
+  <a href="courses.html">My Courses</a>
+  <a href="add.html">Add Course</a>
+  <a href="contact.html">Contact Us</a>
+                   </nav>
+                   <h2> Add a New course</h2>
+        </header>
+        <main>
+          <div class="form-container">
+<form method="post" class="add">
+    <p>Select Course:</p>
+<select name="course" required>
+  <option value="">-- Select a course --</option>
+  <option value="cs">Computer Science</option>
+  <option value="it">Information Technology</option>
+  <option value="ai">Artificial Intelligence</option>
+  <option value="net">Networking</option>
+  <option value="ds">Data Science</option>
+</select>
+<br> </br>
+<label>Select the instructor for the chosen course:</label><br>
+  <select name="instructor" required>
+    <option value="">-- Select instructor --</option>
+    <option value="ahmed">Dr. Ahmed Ali</option>
+    <option value="sara">Dr. Sara Hassan</option>
+    <option value="donia">Prof. Donia ehab</option>
+    <option value="mona">Dr. Mona Kamal</option>
+    <option value="ganna">Dr. Ganna mahmoud</option>
+  </select>
+
+  <br><br>
+
+  <label>Enter course credit hours:</label><br>
+  <input type="number" name="hours"min="1" max="3" required>
+
+  <br><br>
+
+  <label>Add notes for the course:</label><br>
+  <textarea name="notes" rows="4" cols="30"></textarea>
+
+  <br><br>
+
+  <button type="submit" class="submit">Add Course</button>
+
+</form>
+</div>
+        </main>
+        <footer>
+            <p class=" notes">If you encounter any problem, contact your academic advisor.</p>
+        </footer>
+    </body>
+    </html>
